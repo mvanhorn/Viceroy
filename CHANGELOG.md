@@ -1,6 +1,7 @@
 ## Unreleased
 
 - Add stub implementations for resvpnproxy hostcalls.
+- Add options for experimenting with wasm gc and exceptions. ([#601](https://github.com/fastly/Viceroy/pull/601))
 
 ## 0.16.5 (2026-03-23)
 
